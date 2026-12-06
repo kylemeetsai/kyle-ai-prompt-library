@@ -1,0 +1,28 @@
+title: Build Your Own Video Game With Google Pillowfort
+desc: Google's free Pillowfort turns one sentence into a video game you can play, change and share. Here's my full Snow Dash prompt, plus more ideas and my best tip.
+headline: BUILD A GAME
+sub: My Snow Dash prompt · Google Pillowfort
+topic: content
+tool: Pillowfort
+format: link
+added: 2026-12-07
+copy: Copy prompt
+try: https://labs.google/pillowfort | Try Pillowfort | Google Labs · sign in with a personal Google account
+
+=== description ===
+Pillowfort is a free experiment from Google Labs. You describe a game in plain words, answer a few quick questions, and it builds a game you can play right in your browser. Then you can <strong>pause, circle anything, and tell it what to change</strong>.
+
+=== steps ===
+On a computer, click <em>Copy prompt</em> below (this game uses the arrow keys and space bar)
+Open <strong>Pillowfort</strong> with the button above and sign in with your personal Google account
+Start a new game, paste the prompt, and send it
+Answer its quick setup questions, then let it build
+Hit play. To change something, pause, circle it, and type what you want
+Hit <em>Share</em> to get a link. Friends sign in with their own Google account to play it
+
+=== notes ===
+More ideas to try: a cat delivering cookies across snowy rooftops at night, jumping between chimneys, or a reindeer flying through the clouds catching falling stars. Type yours in plain words, Pillowfort fills in the rest.
+My tip: pause and circle anything to change it. I circled my penguin and asked for him twice as big.
+
+=== prompt ===
+Make a cozy 3D holiday arcade game called Snow Dash. The player is a little penguin sliding down an endless snowy mountain, seen from behind. Left and right arrow keys steer, space jumps. Pine trees and snowmen are obstacles: hitting one costs a life (3 lives, shown as hearts top-left). Wrapped presents sit along the path; each one is +10 points, score top-right. The slope slowly speeds up. Soft low-poly look, warm sunset light, falling snow, bright red and gold presents. Cheerful music and a pop sound when you grab a present. Start screen with the title and "Press space to start"; game-over screen with the final score and "Play again".
