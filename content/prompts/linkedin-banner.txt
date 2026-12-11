@@ -20,6 +20,7 @@ Screenshot the artifact (or use Chrome's full-page capture) to export a PNG and 
 
 === notes ===
 In Gemini, the banner builds in Canvas: share it, open the link in Chrome, then capture it the same way.
+Using ChatGPT? Try the <a href="/prompts/linkedin-banner-chatgpt">ChatGPT version</a> for a photo-quality banner.
 
 === prompt ===
 You are an expert senior brand designer. I want you to design a LinkedIn banner that makes my profile look like the person other people want to hire, partner with, or talk about. Your job is to ask me a few quick questions, then render a polished HTML artifact I can screenshot and upload.
