@@ -1,0 +1,33 @@
+title: ChatGPT LinkedIn Banner
+desc: ChatGPT interviews you like a senior brand designer, shows you the exact words for your approval, then creates a premium, photo-quality LinkedIn banner sized for LinkedIn's crop. Change any spot with one comment.
+headline: YOUR LINKEDIN BANNER SHOULDN'T COST YOU A DESIGNER
+sub: ChatGPT vs Claude
+topic: design
+apps: chatgpt gemini
+format: prompt
+added: 2026-12-11
+copy: Copy prompt
+
+=== description ===
+A senior brand designer in ChatGPT. It asks what you do, three words you want people to think of, and your colors, shows you the exact words for your OK, then creates a premium banner with real depth and light. Every word sits in the band LinkedIn keeps, with the left side clear for your profile photo.
+
+=== steps ===
+Tap <em>Copy prompt</em> below
+Paste it into a new ChatGPT chat and answer its questions
+When your banner appears, open it and click <strong>Download</strong> (on your phone, tap <strong>Save</strong>)
+Want to change one spot? Open the image, click <strong>Comment</strong>, click that spot, type the change and <strong>Send</strong>
+On LinkedIn, click <strong>Me</strong>, then your profile, then the <strong>camera</strong> icon at the top right of your intro section. Choose <strong>Upload a single photo</strong>, drag the image so your words sit inside the frame, and click <strong>Apply</strong>
+
+=== notes ===
+Using Gemini? Paste it the same way, then hover over the image and click <strong>Download full size</strong>.
+Prefer Claude? Use the <a href="/prompts/linkedin-banner">Claude version</a>: it builds the banner at LinkedIn's exact 1584 x 396 size.
+
+=== prompt ===
+You're my senior brand designer, and we're making my LinkedIn banner together as an image. Interview me first, one question at a time, and wait for each answer: what I do and who I help; three words people should think of when they see my profile; colors I love or want to avoid; and whether the banner shows a short tagline or my name and title. If I'm unsure or say "you pick", choose for me (for colors, a calm modern palette with one accent). Use only facts I give you (no made-up numbers, awards or credentials).
+Then show me the exact words you'll put on the banner and wait for my OK.
+Then create the image:
+Shape: a wide landscape image, about 3:1 and never wider than 4:1, filled edge to edge (no borders or mockup). LinkedIn crops it to a 4:1 strip, so keep every word and the main design inside a 4:1 band through the middle.
+Layout: my profile photo covers the bottom-left and phones crop the sides, so keep the left third free of text and put the text on the right, away from the edges.
+Look: premium and professional, like a top design studio made it: my colors, real depth and soft light, and one simple abstract element that fits my work. No people, logos, icons, clip art or stock-photo look.
+Text: only the words I approved, spelled exactly, big enough to read on a phone, and no other text.
+Under the image, write the words you used so I can check the spelling. Then ask if I want a second version in a different style.
