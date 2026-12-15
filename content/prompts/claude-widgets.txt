@@ -1,0 +1,29 @@
+title: Make Your Own Claude Widget
+desc: Turn almost anything into a Home Screen widget just by asking Claude. The steps to make one and add it to your phone, plus the prompt from the video.
+headline: CLAUDE WIDGETS
+sub: 60 second setup · the steps + the prompt
+topic: design
+apps: claude
+format: guide
+added: 2026-12-17
+copy: Copy prompt
+try: https://claude.com/resources/articles/make-widgets | Read Anthropic's guide | Anthropic's widgets article · no sign-in needed
+
+=== description ===
+Claude just released <strong>custom widgets</strong> for your phone. Tell Claude what you want your widget to show, and it builds it for you in every size, <strong>even for your Lock Screen</strong>. Here are the steps, plus the exact prompt from the video.
+
+=== steps ===
+<strong>You need:</strong> the newest Claude app on an iPhone or iPad with iOS 26.4 or later, or an Android phone with Android 12 or later
+<strong>Copy the prompt below</strong> and change Christmas, the names and the look to your own if you like. Then paste it into a new chat in the Claude app (not an incognito chat)
+<strong>Let Claude finish.</strong> It builds the widget right in the chat and shows you each size
+<strong>Add it on iPhone:</strong> touch and hold your Home Screen, tap <strong>Edit</strong>, then <strong>Add Widget</strong>. Find <strong>Claude</strong>, swipe over to <strong>Widgets</strong> and pick the medium or large size (they have room for every gift). Tap <strong>Add Widget</strong>, then <strong>Choose</strong>, pick yours and tap outside the box
+<strong>Add it on Android:</strong> touch and hold an empty spot on your Home Screen, tap <strong>Widgets</strong> and find <strong>Claude</strong>. Touch and hold a widget, slide it into place, and pick yours if it asks
+<strong>Claude not in the list?</strong> Touch and hold the Claude app icon and tap <strong>Don't Require Face ID</strong>. <strong>No Widgets option?</strong> Update your iPhone and the Claude app, open Claude once, and try again
+
+=== notes ===
+Want to change it? Ask in the same chat, like "Make the numbers bigger", and the widget updates.
+Good to know: widgets are in beta, so Claude may not get it right the first time. Just ask again in the same chat. They update on their own, but pause if you don't open the Claude app for about a week. Open it and they start again.
+After the holidays, swap Christmas for any day you're counting down to: a trip, a launch, a birthday.
+
+=== prompt ===
+Make me a Home Screen widget that counts down the days to Christmas and the gifts I still need to buy: Mom, Dad and Secret Santa. Let me tap a gift to check it off so the count goes down. Make it festive but clean with big numbers.
