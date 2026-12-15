@@ -5,7 +5,7 @@ sub: 60 second setup · the steps + the prompt
 topic: design
 apps: claude
 format: guide
-added: 2026-12-17
+added: 2026-12-15
 copy: Copy prompt
 try: https://claude.com/resources/articles/make-widgets | Read Anthropic's guide | Anthropic's widgets article · no sign-in needed
 
