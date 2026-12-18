@@ -9,6 +9,8 @@
 /README.md / 301
 /tools/* / 301
 /content/* / 301
+/claude-quick-write /prompts/claude-quick-write 301
+/claude-quick-write.html /prompts/claude-quick-write 301
 /claude-widgets /prompts/claude-widgets 301
 /claude-widgets.html /prompts/claude-widgets 301
 /claude-duet-setup /prompts/claude-duet-setup 301
