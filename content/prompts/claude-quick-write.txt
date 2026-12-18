@@ -1,0 +1,61 @@
+title: Voice to Text Anywhere with Claude Quick Write
+desc: Talk instead of typing: voice to text, or dictation, in almost any app on your computer. How to turn on Claude's Quick Write, the keys, the best ways to use it, and a cheat sheet to keep.
+headline: CLAUDE QUICK WRITE
+sub: voice to text anywhere · setup + best practices
+topic: content
+apps: claude
+format: guide
+added: 2026-12-17
+tiktok: 7720489163233004813
+copy: Copy cheat sheet
+
+=== description ===
+<strong>Quick Write</strong> is Claude's new way to talk instead of type, in almost any app on your computer: emails, notes, messages, even Google. Hold one key, talk, let go, and your words land right where your cursor is. Hold two keys and <strong>Claude writes or edits it for you</strong>. Here's the setup, the best ways to use it, and the tips that make it work every time.
+
+=== steps ===
+<strong>You need:</strong> the Claude desktop app, updated to the newest version, on a Mac (macOS 14 or later), Windows, or Linux (X11). Quick Write is in beta, so if you don't see it yet, update the app and check again. On a work computer, your IT team may need to turn it on
+<strong>Turn it on:</strong> open Claude's <strong>Settings</strong> and go to <strong>Desktop app</strong> (or type "quick" in the Settings search box). Under <strong>Quick write</strong>, turn on <strong>Dictate anywhere</strong> and click <strong>Got it</strong>. On a Mac, allow <strong>Microphone</strong> and <strong>Accessibility</strong> when it asks. If your Mac opens System Settings, switch <strong>Claude</strong> on under Accessibility
+<strong>Talk instead of type:</strong> click where you want the words, then hold <strong>Right Command</strong> (Windows and Linux: <strong>Right Ctrl</strong>), talk, and let go. Your words are typed right at your cursor
+<strong>Have Claude write it for you:</strong> click where the text should go, then hold <strong>Right Command + Right Option</strong> (Windows and Linux: <strong>Right Ctrl + Right Shift</strong>) and say what you need, like "reply that Thursday works and ask what time." Rather type your ask? Hold <strong>Right Option</strong> (Windows and Linux: <strong>Right Alt</strong>) and type it. Short text is usually typed right in. Longer text shows up as a preview first
+<strong>Fix what you already wrote:</strong> select the text first, then hold the same keys and say "make this shorter" or "make this friendlier." Claude swaps in the new version as plain text (bold and links drop off)
+<strong>Ask about what's on screen:</strong> select some text and ask a question, like "what's the deadline in this email?" Claude answers instead of typing
+
+=== notes ===
+<strong>Best ways to use it:</strong> replying to emails and messages, brain dumps into your notes, grocery and to-do lists, search boxes, and long first drafts you tidy up later.
+<strong>Hold, then talk:</strong> press the key a beat before you start and let go only after your last word, so nothing gets cut off. If nothing happens, hold a little longer without touching other keys.
+<strong>Talk naturally:</strong> Clean up dictation is on by default and tidies your words before typing them. It doesn't always catch a change of mind ("Tuesday, actually make that Thursday"), so read it before you hit send.
+<strong>Want your exact words?</strong> Press <strong>Esc</strong> while it's cleaning up and it types exactly what you said. Or turn off Clean up dictation in Settings.
+<strong>Replying to something?</strong> With nothing selected, Claude may ask to read the window first. Say yes so it knows what you're replying to. It only reads it if you agree. <strong>Always</strong> covers every window of that app or every page of that site, so save it for apps you're comfortable with.
+<strong>Teach it your words:</strong> add names, brands and work terms to <strong>Words to recognize</strong> in the Quick write settings.
+<strong>Pick your own key:</strong> don't love the default key? Change it in Settings, under Quick write.
+<strong>Talk in chunks:</strong> dictation stops on its own after two minutes. No text box where you clicked? Your words are copied, so just paste.
+<strong>Where it won't type:</strong> password fields, password managers, terminals, and any app on your never-type list in Settings. In Google Docs, to change text, paste it into the typing field first.
+<strong>Your privacy:</strong> what you say, plus any text you select or let it read, goes to Claude to do the job. Your audio isn't stored. Requests are saved in Settings, under Privacy, Your data, Quick write, until you delete them.
+
+=== prompt ===
+QUICK WRITE CHEAT SHEET (Claude desktop app)
+
+TALK INSTEAD OF TYPE
+Click where you want the words, then:
+Mac: hold Right Command, talk, let go
+Windows / Linux: hold Right Ctrl, talk, let go
+
+HAVE CLAUDE WRITE IT FOR YOU
+Click where the text should go, then:
+Mac: hold Right Command + Right Option, say what you need, let go
+Windows / Linux: hold Right Ctrl + Right Shift, say what you need, let go
+Rather type your ask? Right Option (Mac) or Right Alt (Windows / Linux)
+
+THINGS TO SAY (with the "write it for you" keys)
+"Reply that Thursday works and ask what time."
+"Write a friendly no to this invite."
+"Make this shorter and warmer." (select the text first)
+"Turn this into a bulleted list." (select the text first)
+"Fix the spelling and grammar but keep my words." (select the text first)
+"What's the deadline in this email?" (select the email first)
+
+QUICK TIPS
+Hold the key a beat before you talk. Let go after your last word.
+Esc while it's cleaning up = your exact words.
+It may ask to read the window first. Say yes when you want it to.
+Read it before you hit send.
