@@ -84,7 +84,10 @@
   cards.forEach(c => { if (today - dateOf(c.dataset.added) < NEW_DAYS * DAY) c.querySelector('.new').hidden = false; });
   Object.assign(SYNONYMS, { gemeni: 'gemini', gemenai: 'gemini', chatgbt: 'chatgpt', vacation: 'travel|trip|itinerary', trip: 'travel|trip|itinerary', holiday: 'travel|trip|itinerary', excel: 'spreadsheet|sheets|csv', spreadsheet: 'spreadsheet|sheets|csv', youtube: 'youtube|video', subscription: 'subscription', bill: 'bill|subscription|refund|budget' });
   const STOP = new Set(['a', 'an', 'the', 'for', 'my', 'to', 'of', 'and', 'with', 'in', 'on', 'me', 'i', 'how', 'do', 'can', 'you', 'your', 'is', 'it', 'that', 'what', 'prompt', 'prompts']);
-  const hay = cards.map(c => ' ' + norm(c.textContent + ' ' + TOPIC_WORDS[c.dataset.topic] + ' ' + c.dataset.apps + ' ' + c.dataset.format).replace(/\s+/g, ' '));
+  // Each text piece of a card joined with spaces: textContent ran the topic label, the New badge, the title and the
+  // description together ("NewVoice to Text...WriteTalk..."), so the first word of a title or description never matched.
+  const textOf = el => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); const out = []; while (w.nextNode()) out.push(w.currentNode.nodeValue); return out.join(' '); };
+  const hay = cards.map(c => ' ' + norm(textOf(c) + ' ' + TOPIC_WORDS[c.dataset.topic] + ' ' + c.dataset.apps + ' ' + c.dataset.format).replace(/\s+/g, ' '));
   const titles = cards.map(c => ' ' + norm(c.querySelector('h3').textContent));
   const tokens = q => norm(q).split(/\s+/).filter(w => w && SYNONYMS[w] !== '' && !STOP.has(w));
   const alts = w => { const base = w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w; const list = (SYNONYMS[w] || SYNONYMS[base] || base).split('|'); if (!list.includes(base)) list.push(base); return list; };
