@@ -85,7 +85,8 @@ a:hover .arrow { transform: translateX(3px); }
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav a { text-decoration: none; font-size: 15px; font-weight: 500; color: var(--muted); padding: 8px 12px; border-radius: 999px; }
 .nav a:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
-.nav .nav-cta { color: var(--chip-ink); background: var(--chip); font-weight: 600; margin-left: 6px; }
+.nav .nav-cta { color: var(--chip-ink); background: var(--chip); font-weight: 600; margin-left: 6px; white-space: nowrap; }
+@media (max-width: 400px) { .nav .nav-cta { padding: 8px 12px; font-size: 14.5px; margin-left: 0; } }
 .nav .nav-cta:hover { color: var(--chip-ink); background: var(--chip); opacity: .88; }
 
 /* ---------- hero ---------- */
@@ -277,6 +278,9 @@ dialog.drawer::backdrop { background: rgba(12,14,17,.42); backdrop-filter: blur(
 .work-card .btn { justify-self: start; }
 .work-card .btn-ghost { color: var(--work-ink); border-color: var(--work-line); }
 .work-card .btn-ghost:hover { border-color: var(--work-ink); }
+.work-card.wide { grid-template-rows: none; gap: clamp(18px, 3vw, 28px); padding: clamp(22px, 3.4vw, 32px); }
+.work-copy, .work-side { display: grid; gap: 14px; align-content: start; min-width: 0; }
+@media (min-width: 860px) { .work-card.wide { grid-template-columns: 1.1fr 1fr; align-items: center; } .work-card.wide .work-side { padding-left: clamp(18px, 3vw, 32px); border-left: 1px solid var(--work-line); } }
 .email-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; padding: 16px 18px; border-radius: 14px; background: color-mix(in srgb, var(--work-ink) 8%, transparent); }
 .email { font: 600 clamp(17px, 2.4vw, 22px)/1.2 var(--body); color: var(--work-ink); text-decoration: none; overflow-wrap: anywhere; min-width: 0; }
 .email:hover { text-decoration: underline; }
