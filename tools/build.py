@@ -172,7 +172,7 @@ HEADER = '''<header class="site-header">
       <a class="hide-sm" href="/#prompts">Prompts</a>
       <a class="hide-sm" href="/#videos">Videos</a>
       <a class="hide-sm" href="/#about">About</a>
-      <a class="nav-cta" href="/#work">Work with me</a>
+      <a class="nav-cta" href="mailto:kyle.meets.ai@gmail.com?subject=Brand%20partnership">Partner with me</a>
     </nav>
   </div>
 </header>
@@ -186,7 +186,7 @@ FOOTER = f'''<footer class="site-footer">
       <a href="/#videos">Videos</a>
       <a href="{TIKTOK}" target="_blank" rel="noopener">TikTok</a>
       <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram</a>
-      <a href="/#work">Work with me</a>
+      <a href="/#work">Partner with me</a>
     </nav>
     <span class="fine">© {datetime.date.today().year} KyleMeetsAI</span>
   </div>
@@ -339,7 +339,7 @@ def home_page(prompts):
     left = re.findall(r'\{\{[A-Z_]+\}\}', body)
     if left:
         sys.exit(f'home.html: unfilled {left}')
-    desc = 'Kyle teaches everyday people and businesses how to put AI to work, with a free library of the exact prompts from every video.'
+    desc = 'Kyle teaches everyday people and professionals how to put AI to work, with a free library of the exact prompts from every video.'
     return (head('KyleMeetsAI · AI made easy', desc, '/') + HEADER + body.replace('<main id="top">', '<main id="main">') +
             f'\n<script src="/assets/home.js?v={version("assets/home.js")}" defer></script>\n</body>\n</html>\n')
 
