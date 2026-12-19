@@ -170,6 +170,7 @@ HEADER = '''<header class="site-header">
     <a class="wordmark" href="/" aria-label="KyleMeetsAI home"><img src="/assets/photo/kyle-tiktok-avatar.jpg" alt="" width="36" height="36"><span>KyleMeets<b>AI</b></span></a>
     <nav class="nav" aria-label="Main">
       <a class="hide-sm" href="/#prompts">Prompts</a>
+      <a class="hide-sm" href="/?q=agent#prompts">Agents</a>
       <a class="hide-sm" href="/#videos">Videos</a>
       <a class="hide-sm" href="/#about">About</a>
       <a class="nav-cta" href="mailto:kyle.meets.ai@gmail.com?subject=Brand%20partnership">Partner with me</a>

@@ -70,6 +70,8 @@ section { padding-block: clamp(56px, 9vw, 104px); }
 .btn:active { transform: scale(.97); }
 .btn-primary { background: var(--accent); color: var(--on-accent); }
 .btn-primary:hover { background: color-mix(in srgb, var(--accent) 88%, var(--ink)); }
+.btn-ink { background: var(--chip); color: var(--chip-ink); }
+.btn-ink:hover { background: color-mix(in srgb, var(--chip) 86%, var(--accent)); }
 .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
 .btn-ghost:hover { border-color: var(--ink); }
 .btn.is-copied { background: var(--ok); color: #fff; }
