@@ -1,0 +1,30 @@
+title: Make a Workout Tracker Widget with Claude
+desc: Put today's workout on your Home Screen and tap each lift as you finish it. The steps to make it and add it to your phone, plus the prompt from the video.
+headline: WORKOUT WIDGET
+sub: with Claude · the steps + the prompt
+topic: health
+apps: claude
+format: guide
+added: 2026-12-21
+copy: Copy prompt
+try: https://claude.com/resources/articles/make-widgets | Read Anthropic's guide | Anthropic's widgets article · no sign-in needed
+
+=== description ===
+Claude's <strong>Home Screen widgets</strong> can track your workouts. Tell Claude your split and how the widget should work, and it builds <strong>today's workout with your sets and reps</strong>, plus what's on tomorrow. Then tap each lift right on your Home Screen as you finish it. Here are the steps, plus the prompt from the video.
+
+=== steps ===
+<strong>You need:</strong> the newest Claude app on an iPhone or iPad with iOS 26.4 or later, or an Android phone with Android 12 or later
+<strong>Copy the prompt below</strong> and change the split and the lifts to your own (push, pull, legs is just the example). Then paste it into a new chat in the Claude app (not an incognito chat)
+<strong>Let Claude finish.</strong> It builds the widget right in the chat, and you can tap the lifts there to try it out
+<strong>Add it on iPhone:</strong> touch and hold your Home Screen, tap <strong>Edit</strong>, then <strong>Add Widget</strong>. Find <strong>Claude</strong>, swipe over to <strong>Widgets</strong> and pick the large size (it shows every lift and tomorrow's workout). Tap <strong>Add Widget</strong>, then <strong>Choose</strong> (touch and hold the new widget if you don't see it), pick yours and tap outside the box
+<strong>Add it on Android:</strong> in the chat, pick a size and tap <strong>Add to home screen</strong>. Or touch and hold your home screen, tap <strong>Widgets</strong> and find <strong>Claude</strong>
+<strong>Tap a lift</strong> each time you finish it. Tap it again to undo. At 4 of 4 it shows done and fills in today on your week
+<strong>Claude not in the list?</strong> Touch and hold the Claude app icon and tap <strong>Don't Require Face ID</strong>. <strong>No Widgets option?</strong> Update your phone and the Claude app, open Claude once, and try again
+
+=== notes ===
+Good to know: widgets can't pull from most fitness apps, like Strava, so this one is tap to log.
+Want to change it? Ask in the same chat, like "Swap squats for deadlifts", and the widget updates.
+Widgets are in beta, so Claude may not get it right the first time. Just ask again in the same chat.
+
+=== prompt ===
+Make me a Home Screen widget with today's workout. Mon to Sat: push, pull, legs, twice. Sunday off. 4 classic lifts a day with sets and reps. Fit all 4 on medium. Tap a lift to check it off, tap again to undo. At 4 of 4, show DONE and fill in today on a week strip. White, electric blue, lime checks, big numbers.
