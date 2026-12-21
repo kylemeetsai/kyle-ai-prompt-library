@@ -1,0 +1,30 @@
+title: Make a Habit Tracker Widget with Claude
+desc: Track your habits right on your Home Screen with a grid of dots and a streak for each. The steps to make it and add it to your phone, plus the prompt from the video.
+headline: CLAUDE WIDGETS
+sub: 2027 habit tracker · the steps + the prompt
+topic: health
+apps: claude
+format: guide
+added: 2026-12-29
+copy: Copy prompt
+try: https://claude.com/resources/articles/make-widgets | Read Anthropic's guide | Anthropic's widgets article · no sign-in needed
+
+=== description ===
+Claude's <strong>Home Screen widgets</strong> can track your habits for you. Tell Claude which habits you want to track, and it builds a grid of dots with <strong>a streak for each</strong>. Then tap a habit right on your Home Screen to fill in today's dot. Here are the steps, plus the prompt from the video.
+
+=== steps ===
+<strong>You need:</strong> the newest Claude app on an iPhone or iPad with iOS 26.4 or later, or an Android phone with Android 12 or later
+<strong>Copy the prompt below</strong> and change the 3 habits to your own (short ones fit best). Then paste it into a new chat in the Claude app (not an incognito chat)
+<strong>Let Claude finish.</strong> It builds the widget right in the chat and shows you each size
+<strong>Add it on iPhone:</strong> touch and hold your Home Screen, tap <strong>Edit</strong>, then <strong>Add Widget</strong>. Find <strong>Claude</strong>, swipe over to <strong>Widgets</strong> and pick the large size. Tap <strong>Add Widget</strong>, then <strong>Choose</strong>, pick yours and tap outside the box
+<strong>Add it on Android:</strong> in the chat, pick a size and tap <strong>Add to home screen</strong>. Or touch and hold your home screen, tap <strong>Widgets</strong> and find <strong>Claude</strong>
+<strong>Tap right on a habit</strong> each day to fill in its dot. Tap it again to undo, or use the arrows to go back a day you missed
+<strong>Claude not in the list?</strong> Touch and hold the Claude app icon and tap <strong>Don't Require Face ID</strong>. <strong>No Widgets option?</strong> Update your phone and the Claude app, open Claude once, and try again
+
+=== notes ===
+Already on a streak? Add this line before you send, with your own numbers: "Fill in my streaks up to yesterday: 12, 30 and 5 days."
+Want to change it? Ask in the same chat, like "Make the dots bigger", and the widget updates.
+Good to know: widgets are in beta, so Claude may not get it right the first time. Just ask again in the same chat.
+
+=== prompt ===
+Make me a habit tracker widget for my Home Screen with 3 habits: up by 6 AM, read 10 pages and no sugar. Give each one a grid of dots for this month and a big streak number. Let me tap a habit to fill or clear today's dot, and let me select any day to enter. Use bold, bright colors on black.
