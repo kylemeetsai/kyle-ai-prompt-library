@@ -11,6 +11,8 @@
 /content/* / 301
 /claude-habit-tracker /prompts/claude-habit-tracker 301
 /claude-habit-tracker.html /prompts/claude-habit-tracker 301
+/workout-tracker-widget /prompts/workout-tracker-widget 301
+/workout-tracker-widget.html /prompts/workout-tracker-widget 301
 /claude-quick-write /prompts/claude-quick-write 301
 /claude-quick-write.html /prompts/claude-quick-write 301
 /claude-widgets /prompts/claude-widgets 301
