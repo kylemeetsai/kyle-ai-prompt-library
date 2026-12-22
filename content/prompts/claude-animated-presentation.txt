@@ -1,0 +1,67 @@
+title: Turn Messy Notes into an Animated 3D Presentation
+desc: Paste your messy notes into Claude and get an animated 3D presentation you can click through. The full prompt to try, plus the best practices that make it look great.
+headline: ANIMATED PRESENTATION
+sub: with Claude Opus 5.6 · prompt + best practices
+topic: career
+apps: claude
+format: guide
+added: 2026-12-22
+copy: Copy prompt
+
+=== description ===
+Give Claude your messy notes and it builds an <strong>animated 3D presentation</strong> where your numbers become a city: the bigger the number, the taller the building, and every slide flies you to a new spot. Copy the prompt below, paste it into Claude, and it asks for your notes. No notes handy? Say <strong>SAMPLE</strong> and it uses the example from the video.
+
+=== steps ===
+<strong>Copy the prompt</strong> on this page
+<strong>Start in Claude:</strong> open Claude in your browser or the desktop app and start a new chat. Click the model name next to the send button, pick <strong>Opus 5.6</strong>, then paste the prompt and send it. A computer works best
+<strong>Give it your notes:</strong> Claude asks for them and who will be watching. Messy is fine. Or say <strong>SAMPLE</strong> to try it first
+<strong>Let it build:</strong> this takes several minutes. It opens beside your chat. If you don't see it, click its card in the chat
+<strong>Click through it:</strong> each click flies you to the next slide. If the arrow keys do nothing, click once inside the presentation first
+<strong>Change anything by asking:</strong> type it in the chat, one change at a time, like "Give it a more futuristic look", "Make the labels bigger", or "Use my brand colors: navy and gold"
+
+=== notes ===
+<strong>What to put in your notes:</strong> the numbers, what they mean, who's watching, and what happens next. Leave out anything private, like client names and contact details.
+<strong>Pick one picture for your numbers:</strong> a city works well for sales by month. To try another, add a line with your notes, like "use mountains instead of a city". Mountains suit goals, planets suit products, and a road suits a project timeline.
+<strong>One idea per slide:</strong> one short headline each. If a slide feels busy, ask Claude to split it.
+<strong>Check every number</strong> before you show anyone. Then click through it on the screen you'll present on, with the internet connected.
+<strong>Sharing it:</strong> it's a web page, not a PowerPoint file, and it starts private. On a computer, open it, click <strong>Share</strong>, choose <strong>Anyone with the link</strong>, and copy the link. Anyone with that link can see your numbers. If you don't see that choice, open the menu on its title, choose <strong>Export</strong>, then <strong>HTML</strong>, and send the file.
+<strong>If Claude won't build it:</strong> check that <strong>Create and edit files</strong> is on in Settings, under Capabilities.
+
+=== prompt ===
+Turn my messy notes into an animated 3D presentation I can click through.
+
+First, send me this one message and wait for my answer: "Paste your notes (messy is fine, but leave out anything private) and tell me who will be watching. Or say SAMPLE to try it with example notes." If my notes are already in this chat, skip that. Then build it without more questions.
+
+Only if I say SAMPLE, use these notes:
+kyle realty, end of 2026. homes sold: jan 8, feb 11, mar 15, apr 19, may 24, june 31 (best ever), jul 28, aug 22, sept 18, oct 26, nov 17, dec 12. total 231, last year was 164. clients from: referrals 96, online 81, open houses 54. avg days to sell 21, was 34 in 2025. 2027 goal: 300 homes, hire 2 more agents, open a 2nd office, call leads back within the hour.
+
+THE IDEA
+Build one 3D city at sunset where my numbers are the buildings: the bigger the number, the taller the building. If my notes have months, make each month a building. If they don't, use whatever I'm comparing (products, teams, projects). If there are few or no numbers, make each main point a landmark and tell me the heights are decorative. If I ask for a different picture, like mountains or planets, use that instead of a city.
+
+THE SLIDES
+Up to 7 slides, fewer if my notes are short. Every slide is a stop in the same city and the camera flies there in one smooth move of about 2 seconds. Never cut to a blank slide.
+- First: a title, while the skyline rises out of the ground. Going back to this slide replays it.
+- Next: the main total or main message, with each building labeled. If it's a number, count up to it.
+- Then: the standout result, close up, lit in bright orange.
+- Then: the other main points in my notes, one per slide.
+- Last: pull back over the whole city as it turns to night. If my notes have a goal or next steps, one new glowing tower rises for them. If not, end on the main takeaway.
+
+THE LOOK
+- Deep purple sky, warm peach horizon, light haze, glowing windows. Clean and modern, like a high-end miniature model.
+- Cream and slate blue buildings. Only the building that matters on each slide is orange.
+- Set the buildings in short rows with streets between them, seen from above at an angle. If there are more than 12, show the ones that matter most and tell me what you left out.
+- One big, bold white headline per slide, at the top on open sky, never over a building. No bullet points, no emoji.
+- Keep every building I'm talking about in view, with its label large and always in front. It should fit a laptop, a projector and a phone.
+
+HOW IT WORKS
+- Build it as one custom web page artifact with Three.js r128 loaded from cdnjs as one script. Not a Slides deck and not a 3D Build. No add-ons or other libraries.
+- Click, tap, right arrow or space goes forward. Left arrow goes back. Ignore clicks while the camera is flying. Small dots show which slide I'm on.
+- Keep a slow camera drift and a few tiny cars, so it never looks frozen. Keep it simple enough to run smoothly.
+
+THE NUMBERS
+- Use only the names and numbers in my notes, plus simple math from them, like a total or percent change. Never make one up. If something doesn't add up, leave it off and tell me.
+- Buildings I'm comparing share one scale that starts at zero. A different kind of number gets its own block and its own scale, out of view until its slide. Show negative numbers as text, not buildings.
+- A goal tower is a symbol, not to scale, so label it as a goal.
+- Before you finish, check every label and total against my notes.
+
+When it's done, tell me in two lines how to move through it, list anything you left out or weren't sure of, and give me three ideas for changes I could ask for next.
