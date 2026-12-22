@@ -18,13 +18,13 @@
   const here = location.pathname;
   addEventListener('popstate', () => { if (location.pathname !== here) location.reload(); });
 
-  const box = document.getElementById('prompt-text');
   const flash = (btn, text, ms = 1800) => {
     if (!btn.dataset.label) btn.dataset.label = btn.textContent;
     btn.textContent = text; btn.classList.add('is-copied');
     clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = btn.dataset.label; btn.classList.remove('is-copied'); }, ms);
   };
   document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
+    const box = document.getElementById(btn.dataset.copy || 'prompt-text'); // pages with several prompts name their box
     try { await navigator.clipboard.writeText(box.textContent); flash(btn, 'Copied ✓'); }
     catch (e) {
       const r = document.createRange(); r.selectNodeContents(box); const s = getSelection(); s.removeAllRanges(); s.addRange(r);

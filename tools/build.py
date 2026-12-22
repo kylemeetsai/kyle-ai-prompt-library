@@ -6,6 +6,9 @@
 
 Sources (edit these):
   content/prompts/<slug>.txt   one prompt per file (format: CLAUDE.md, "Adding a prompt")
+                               Several short prompts on one page: use "=== prompt: Name ===" once per
+                               prompt instead of "=== prompt ===". Each gets its own copy button, and the
+                               card opens the page (not the drawer). Example: 3-claude-widgets.txt
   tools/templates/home.html    homepage body
   tools/templates/base.css     shared styles (prompt-page styles are appended from here)
 Generated (never hand-edit): index.html, prompts/*.html, 404.html, data/prompts.json,
@@ -82,10 +85,18 @@ def version(rel):
 # ---------------------------------------------------------------- content
 def parse(file):
     slug = os.path.basename(file)[:-4]
-    meta, sections, cur, buf = {}, {}, None, []
+    meta, sections, cur, buf, parts = {}, {}, None, [], []
     for line in read('content', 'prompts', file).split('\n'):
         m = re.fullmatch(r'=== ([a-z]+) ===', line.strip())
-        if m and m.group(1) in SECTIONS and cur != 'prompt':
+        named = re.fullmatch(r'=== prompt: (.+) ===', line.strip())
+        if named and cur != 'prompt':
+            if cur:
+                sections[cur] = '\n'.join(buf).strip('\n')
+            cur, buf = None, []
+            parts.append({'name': named.group(1).strip(), 'lines': []})
+        elif parts:
+            parts[-1]['lines'].append(line)
+        elif m and m.group(1) in SECTIONS and cur != 'prompt':
             if cur:
                 sections[cur] = '\n'.join(buf).strip('\n')
             cur, buf = m.group(1), []
@@ -98,7 +109,12 @@ def parse(file):
             meta[k.strip()] = v.strip()
     if cur:
         sections[cur] = '\n'.join(buf).strip('\n')
-    p = {'slug': slug, **meta,
+    parts = [{'name': x['name'], 'text': '\n'.join(x['lines']).strip()} for x in parts]
+    if parts:
+        sections['prompt'] = '\n\n'.join(f'{x["name"]}:\n{x["text"]}' for x in parts)
+        if not all(x['text'] for x in parts):
+            fail(slug, 'every "=== prompt: Name ===" needs text under it')
+    p = {'slug': slug, **meta, 'parts': parts,
          'apps': meta.get('apps', '').split(), 'tool': meta.get('tool', ''),
          'tiktok': meta.get('tiktok', ''), 'copy': meta.get('copy', 'Copy prompt'),
          'description': sections.get('description', '').strip(),
@@ -200,7 +216,8 @@ def app_chips(p):
 
 
 def card(p):
-    return (f'<a class="p-card" href="/prompts/{p["slug"]}" data-drawer="{p["slug"]}" data-topic="{p["topic"]}" '
+    drawer = '' if p['parts'] else f' data-drawer="{p["slug"]}"'  # several prompts: open the page, each has its own button
+    return (f'<a class="p-card" href="/prompts/{p["slug"]}"{drawer} data-topic="{p["topic"]}" '
             f'data-apps="{" ".join(p["apps"])}" data-format="{p["format"]}" data-added="{p["added"]}"{" hidden" if p["added"] > today else ""}>'
             f'<span class="p-meta"><span class="p-topic">{TOPICS[p["topic"]]}</span><span class="new" hidden>New</span></span>'
             f'<h3>{e(p["title"])}</h3><p>{e(p["desc"])}</p>'
@@ -248,7 +265,8 @@ def prompt_page(p, prompts):
     works = (f'<div class="p-works"><span class="label">Works in</span><span class="apps">{app_chips(p)}</span></div>'
              if names or p['tool'] else '')
     actions = []
-    copy_btn = lambda cls: f'<button class="btn {cls}" type="button" data-copy>{e(p["copy"])}</button>'
+    copy_btn = lambda cls: (f'<a class="btn {cls}" href="#the-prompts">Get the {len(p["parts"])} prompts <span aria-hidden="true">↓</span></a>' if p['parts']
+                            else f'<button class="btn {cls}" type="button" data-copy>{e(p["copy"])}</button>')
     if p.get('try'):
         url, label, sub = (p['try'].split('|') + ['', ''])[:3]
         actions.append(f'<a class="btn btn-primary" href="{e(url.strip())}" target="_blank" rel="noopener">{e(label.strip())} <span aria-hidden="true">↗</span></a>')
@@ -269,6 +287,26 @@ def prompt_page(p, prompts):
     steps = ''.join(f'<li><span>{s}</span></li>' for s in p['steps'])
     notes = ''.join(f'<p>{n}</p>' for n in p['notes'])
     notes = f'<div class="p-notes">{notes}</div>' if notes else ''
+    if p['parts']:
+        boxes = ''.join(
+            f'''
+        <div class="p-box">
+          <div class="p-box-bar"><h3 class="label" id="box-h{i}">{e(x['name'])}</h3><button class="copy-btn" type="button" data-copy="prompt-text-{i}" aria-label="{e(p['copy'])}: {e(x['name'])}">{e(p['copy'])}</button></div>
+          <div class="p-box-text" id="prompt-text-{i}" tabindex="0" aria-labelledby="box-h{i}">{e(x['text'])}</div>
+        </div>''' for i, x in enumerate(p['parts'], 1))
+        box = f'''<section class="p-section" id="the-prompts" aria-labelledby="box-h">
+        <h2 class="p-h2" id="box-h">The {len(p['parts'])} prompts</h2>
+        <div class="p-boxes">{boxes}
+        </div>
+      </section>'''
+    else:
+        box = f'''<section class="p-section" aria-labelledby="box-h">
+        <div class="p-box">
+          <div class="p-box-bar"><h2 class="label" id="box-h">The {e(noun)}</h2><button class="copy-btn" type="button" data-copy>{e(p['copy'])}</button></div>
+          <div class="p-box-text" id="prompt-text" tabindex="0">{e(p['prompt'])}</div>
+        </div>
+        <div class="p-after"><button class="btn btn-primary" type="button" data-copy>{e(p['copy'])}</button></div>
+      </section>'''
     rel = ''.join(card(o) for o in related(p, prompts))
     lede = p['description'] or e(p['desc'])
     body = f'''{HEADER}
@@ -293,13 +331,7 @@ def prompt_page(p, prompts):
         {notes}
       </section>
 
-      <section class="p-section" aria-labelledby="box-h">
-        <div class="p-box">
-          <div class="p-box-bar"><h2 class="label" id="box-h">The {e(noun)}</h2><button class="copy-btn" type="button" data-copy>{e(p['copy'])}</button></div>
-          <div class="p-box-text" id="prompt-text" tabindex="0">{e(p['prompt'])}</div>
-        </div>
-        <div class="p-after"><button class="btn btn-primary" type="button" data-copy>{e(p['copy'])}</button></div>
-      </section>
+      {box}
     </article>
 
     <aside class="kyle-card" aria-label="About Kyle">
