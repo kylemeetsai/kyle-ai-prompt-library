@@ -1,0 +1,38 @@
+title: 3 Claude Widgets You Need
+desc: A habit tracker, a workout tracker and a countdown for your Home Screen. How to create a widget with Claude, plus a short prompt to copy for each one.
+headline: CLAUDE WIDGETS
+sub: 3 you need · the setup guide + a prompt for each
+topic: design
+apps: claude
+format: guide
+added: 2026-12-23
+copy: Copy prompt
+
+=== description ===
+Tell Claude the widget you want and it builds it for your <strong>Home Screen</strong>. Here's <strong>how to create one</strong>, plus the short prompts for all three widgets in the video: a habit tracker, a workout tracker and a countdown.
+
+=== steps ===
+<strong>You need:</strong> the newest Claude app on an iPhone or iPad with iOS 26.4 or later, or an Android phone with Android 12 or later
+<strong>Copy one of the prompts below</strong> and paste it into a new chat in the Claude app (not an incognito chat). Change the habits, the workout or the big day to your own, then send it. Short names fit best
+<strong>Let Claude finish.</strong> It builds the widget right in the chat and shows you each size
+<strong>Add it on iPhone:</strong> touch and hold your Home Screen, tap <strong>Edit</strong>, then <strong>Add Widget</strong>. Find <strong>Claude</strong>, swipe over to <strong>Widgets</strong> in the size you want and tap <strong>Add Widget</strong>. Then tap <strong>Choose</strong>, pick yours and tap outside the box. Don't see Choose? Touch and hold the new widget and tap <strong>Edit Widget</strong>
+<strong>Add it on Android:</strong> in the chat, pick a size, tap <strong>Add to home screen</strong> and confirm. Or touch and hold your home screen, tap <strong>Widgets</strong>, find <strong>Claude</strong>, add the one called <strong>Widget</strong> and pick yours
+<strong>Use it:</strong> tap right on a habit, a lift or a gift to check it off. If you tap an empty spot, Claude opens instead
+<strong>Want all three?</strong> Start a new chat for each prompt and add each widget the same way. Medium fits all three on one empty iPhone page, like at the end of the video. Large gives each one more room
+<strong>Claude not in the list?</strong> Touch and hold the Claude app icon and tap <strong>Don't Require Face ID</strong>. <strong>No Widgets option?</strong> Update your phone and the Claude app, open Claude once, and try again
+
+=== notes ===
+<strong>Have your own idea?</strong> Tell Claude three things: what to show, what a tap should do, and how it should look. Type out anything it should list. For example: "Make me a Home Screen widget with my grocery list: eggs, milk, bananas and coffee. Let me tap an item to check it off. Make it clean with big text."
+<strong>Already on a streak?</strong> Add this line to the habit prompt before you send it, with your own numbers: "Fill in my streaks up to yesterday: 12, 30 and 5 days."
+<strong>Not counting down to Christmas?</strong> Swap in your own day with its date, like "my trip on March 14". Then swap the gifts for what you still need to do, and "festive" for the look you want.
+<strong>Want to change something?</strong> Ask in the same chat, like "Make the numbers bigger", and the widget updates.
+Good to know: widgets are in beta, so Claude may not get it right the first time. Just ask again in the same chat. Your streaks and check-offs are saved on this device only, so signing out of Claude or deleting the app clears them.
+
+=== prompt: Habit tracker ===
+Make me a habit tracker widget for my Home Screen with 3 habits: up by 6 AM, read 10 pages and no sugar. Give each one a grid of dots for this month and a big streak number. Let me tap a habit to fill or clear today's dot, and let me select any day to enter. Use bold, bright colors on black.
+
+=== prompt: Workout tracker ===
+Make me a Home Screen widget with today's workout. Mon to Sat: push, pull, legs, twice. Sunday off. 4 classic lifts a day with sets and reps. Fit all 4 on medium, nothing cut off. Tap a lift to check it off, tap again to undo. At 4 of 4, show DONE and fill in today on a week strip. White, electric blue, lime checks, big numbers.
+
+=== prompt: Countdown ===
+Make me a Home Screen widget that counts down the days to Christmas and the gifts I still need to buy: Mom, Dad and Secret Santa. Let me tap a gift to check it off so the count goes down. Make it festive but clean with big numbers.

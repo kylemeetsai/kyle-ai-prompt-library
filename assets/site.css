@@ -372,8 +372,10 @@ dialog.drawer::backdrop { background: rgba(12,14,17,.42); backdrop-filter: blur(
 .p-notes { display: grid; gap: 10px; margin-top: 22px; padding: 14px 16px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
 .p-notes p { font-size: 15px; color: var(--muted); }
 .p-notes strong, .p-notes em { color: var(--ink); }
+#the-prompts { scroll-margin-top: calc(80px + env(safe-area-inset-top, 0px)); }
 .p-box { border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
 .p-box-bar { position: sticky; top: calc(64px + env(safe-area-inset-top, 0px)); z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 18px; background: var(--surface); border-bottom: 1px solid var(--line); border-radius: 16px 16px 0 0; }
+.p-boxes { display: grid; gap: 18px; margin-top: 16px; }
 .p-box-text { white-space: pre-wrap; overflow-wrap: anywhere; padding: 18px 20px 22px; font: 400 15.5px/1.65 var(--body); }
 .p-box-text:focus-visible { outline-offset: -4px; }
 .p-after { display: flex; margin-top: 16px; }
