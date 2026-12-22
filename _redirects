@@ -9,6 +9,8 @@
 /README.md / 301
 /tools/* / 301
 /content/* / 301
+/claude-animated-presentation /prompts/claude-animated-presentation 301
+/claude-animated-presentation.html /prompts/claude-animated-presentation 301
 /claude-habit-tracker /prompts/claude-habit-tracker 301
 /claude-habit-tracker.html /prompts/claude-habit-tracker 301
 /workout-tracker-widget /prompts/workout-tracker-widget 301
