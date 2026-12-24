@@ -6,6 +6,7 @@ topic: agents
 apps: claude
 format: guide
 added: 2026-12-14
+tiktok: 7719943993844337951
 copy: Copy setup prompt
 
 === description ===

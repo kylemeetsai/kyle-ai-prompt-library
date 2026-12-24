@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kylemeetsai.com/</loc></url>
+  <url><loc>https://kylemeetsai.com/prompts/3-claude-widgets</loc></url>
+  <url><loc>https://kylemeetsai.com/prompts/claude-animated-presentation</loc></url>
+  <url><loc>https://kylemeetsai.com/prompts/claude-habit-tracker</loc></url>
   <url><loc>https://kylemeetsai.com/prompts/workout-tracker-widget</loc></url>
   <url><loc>https://kylemeetsai.com/prompts/claude-quick-write</loc></url>
   <url><loc>https://kylemeetsai.com/prompts/claude-widgets</loc></url>
