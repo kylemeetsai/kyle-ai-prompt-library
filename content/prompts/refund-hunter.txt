@@ -6,7 +6,6 @@ topic: money
 apps: claude chatgpt
 format: prompt
 added: 2026-11-24
-tiktok: 7711774082081017102
 copy: Copy prompt
 
 === description ===

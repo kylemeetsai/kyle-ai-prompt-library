@@ -6,6 +6,7 @@ topic: design
 apps: claude
 format: guide
 added: 2026-12-15
+tiktok: 7719701694153559309
 copy: Copy prompt
 try: https://claude.com/resources/articles/make-widgets | Read Anthropic's guide | Anthropic's widgets article · no sign-in needed
 

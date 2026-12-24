@@ -6,6 +6,7 @@ topic: career
 apps: claude
 format: guide
 added: 2026-12-22
+tiktok: 7722159906001833229
 copy: Copy prompt
 
 === description ===

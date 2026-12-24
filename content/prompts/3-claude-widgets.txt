@@ -6,6 +6,7 @@ topic: design
 apps: claude
 format: guide
 added: 2026-12-23
+tiktok: 7722532231868140814
 copy: Copy prompt
 
 === description ===

@@ -6,6 +6,7 @@ topic: agents
 apps: claude
 format: guide
 added: 2026-12-02
+tiktok: 7714738344026017038
 copy: Copy prompt
 try: https://code.claude.com/docs/en/ship-command | Read Anthropic's guide | Anthropic's /ship docs · no sign-in needed
 
